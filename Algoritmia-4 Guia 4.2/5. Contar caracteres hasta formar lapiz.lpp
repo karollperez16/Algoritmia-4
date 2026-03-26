@@ -1,0 +1,45 @@
+Cadena [10] caracter
+Entero contador
+Logico l, a, p, i, z
+
+Inicio
+
+    contador <- 0
+    l <- Falso
+    a <- Falso
+    p <- Falso
+    i <- Falso
+    z <- Falso
+
+    Mientras NOT (l Y a Y p Y i Y z) Haga
+
+        Escriba "Ingrese un caracter:"
+        Lea caracter
+
+        contador <- contador + 1
+
+        Si caracter = "l" Entonces
+            l <- Verdadero
+        Fin Si
+
+        Si caracter = "a" Entonces
+            a <- Verdadero
+        Fin Si
+
+        Si caracter = "p" Entonces
+            p <- Verdadero
+        Fin Si
+
+        Si caracter = "i" Entonces
+            i <- Verdadero
+        Fin Si
+
+        Si caracter = "z" Entonces
+            z <- Verdadero
+        Fin Si
+
+    Fin Mientras
+
+    Escriba "Cantidad de caracteres leidos: ", contador
+
+Fin

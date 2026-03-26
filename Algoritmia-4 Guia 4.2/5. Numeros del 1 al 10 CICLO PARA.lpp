@@ -1,0 +1,10 @@
+Entero i
+
+Inicio
+
+    Para i <- 10 Hasta 1 Con Paso -1 Haga
+        Escriba i
+        Llamar Nueva_Linea
+    Fin Para
+
+Fin

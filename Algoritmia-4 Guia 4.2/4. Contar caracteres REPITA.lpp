@@ -1,0 +1,20 @@
+Cadena [10] caracter
+Entero contador
+
+Inicio
+
+    contador <- 0
+
+    Repita
+        Escriba "Ingrese un caracter:"
+        Lea caracter
+
+        Si caracter <> "." Entonces
+            contador <- contador + 1
+        Fin Si
+
+    Hasta Que caracter = "."
+
+    Escriba "Cantidad de caracteres: ", contador
+
+Fin

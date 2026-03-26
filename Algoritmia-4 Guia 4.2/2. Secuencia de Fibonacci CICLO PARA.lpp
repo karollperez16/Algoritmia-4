@@ -1,0 +1,25 @@
+Entero n, i
+Entero a, b, c
+
+Inicio
+
+    Escriba "Ingrese la cantidad de numeros:"
+    Lea n
+
+    a <- 0
+    b <- 1
+
+    Escriba a
+    Llamar Nueva_Linea
+    Escriba b
+    Llamar Nueva_Linea
+
+    Para i <- 3 Hasta n Haga
+        c <- a + b
+        Escriba c
+        Llamar Nueva_Linea
+        a <- b
+        b <- c
+    Fin Para
+
+Fin

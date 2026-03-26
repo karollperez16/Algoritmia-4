@@ -1,0 +1,27 @@
+Entero base, exponente, i
+Entero resultado
+
+Inicio
+
+    Escriba "Ingrese la base:"
+    Lea base
+
+    Escriba "Ingrese el exponente:"
+    Lea exponente
+
+    Si exponente = 0 Entonces
+        resultado <- 1
+    Sino
+        Si base = 0 Entonces
+            resultado <- 0
+        Sino
+            resultado <- 1
+            Para i <- 1 Hasta exponente Haga
+                resultado <- resultado * base
+            Fin Para
+        Fin Si
+    Fin Si
+
+    Escriba "El resultado es: ", resultado
+
+Fin

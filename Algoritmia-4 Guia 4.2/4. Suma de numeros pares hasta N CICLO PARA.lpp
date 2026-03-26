@@ -1,0 +1,18 @@
+Entero n, i, suma
+
+Inicio
+
+    Escriba "Ingrese un numero:"
+    Lea n
+
+    suma <- 0
+
+    Para i <- 1 Hasta n Haga
+        Si i % 2 = 0 Entonces
+            suma <- suma + i
+        Fin Si
+    Fin Para
+
+    Escriba "La suma de pares es: ", suma
+
+Fin

@@ -1,0 +1,15 @@
+Entero edad
+
+Inicio
+
+    Escriba "Ingrese su edad:"
+    Lea edad
+
+    Mientras edad < 0 Haga
+        Escriba "Edad incorrecta, intente nuevamente:"
+        Lea edad
+    Fin Mientras
+
+    Escriba "Edad valida"
+
+Fin

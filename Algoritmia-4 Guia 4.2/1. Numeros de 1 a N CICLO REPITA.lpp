@@ -1,0 +1,16 @@
+Entero n, i
+
+Inicio
+
+    Escriba "Ingrese un numero:"
+    Lea n
+
+    i <- 1
+
+    Repita
+        Escriba i
+        Llamar Nueva_Linea
+        i <- i + 1
+    Hasta Que i > n
+
+Fin

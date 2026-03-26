@@ -1,0 +1,14 @@
+Entero numero, i, resultado
+
+Inicio
+
+    Escriba "Ingrese un numero:"
+    Lea numero
+
+    Para i <- 1 Hasta 10 Haga
+        resultado <- numero * i
+        Escriba numero, " x ", i, " = ", resultado
+        Llamar Nueva_Linea
+    Fin Para
+
+Fin
